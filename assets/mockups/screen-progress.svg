@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640" role="img" aria-label="Progress tracking screen">
+  <defs>
+    <linearGradient id="bgp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101010"/>
+      <stop offset="1" stop-color="#0b0b0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="url(#bgp)"/>
+  <rect x="16" y="16" width="328" height="48" rx="12" fill="#121212" stroke="#242424"/>
+  <text x="32" y="46" fill="#eaeaea" font-family="Inter, sans-serif" font-size="16" font-weight="700">Progress</text>
+
+  <!-- Rank badge -->
+  <g transform="translate(40,120)">
+    <circle cx="60" cy="60" r="58" fill="#141414" stroke="#2a2a2a"/>
+    <path d="M60 10 L78 64 L60 112 L42 64 Z" fill="#8B0000"/>
+    <circle cx="60" cy="64" r="14" fill="#5a0000"/>
+    <text x="60" y="150" fill="#dcdcdc" font-family="Inter, sans-serif" font-weight="700" font-size="12" text-anchor="middle">Rank: Commander</text>
+  </g>
+
+  <!-- Stats bars -->
+  <g transform="translate(160,120)">
+    <rect x="0" y="0" width="160" height="14" rx="7" fill="#171717" stroke="#242424"/>
+    <rect x="0" y="0" width="120" height="14" rx="7" fill="#8B0000"/>
+    <text x="0" y="-6" fill="#bdbdbd" font-size="10" font-family="Inter, sans-serif">Lessons</text>
+
+    <rect x="0" y="40" width="160" height="14" rx="7" fill="#171717" stroke="#242424"/>
+    <rect x="0" y="40" width="136" height="14" rx="7" fill="#b30000"/>
+    <text x="0" y="34" fill="#bdbdbd" font-size="10" font-family="Inter, sans-serif">Pronunciation</text>
+
+    <rect x="0" y="80" width="160" height="14" rx="7" fill="#171717" stroke="#242424"/>
+    <rect x="0" y="80" width="96" height="14" rx="7" fill="#8B0000"/>
+    <text x="0" y="74" fill="#bdbdbd" font-size="10" font-family="Inter, sans-serif">Culture</text>
+  </g>
+</svg>
